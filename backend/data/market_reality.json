@@ -1,0 +1,122 @@
+[
+  {
+    "role": "Frontend Developer",
+    "industry": "Tech",
+    "technicalSkills": ["React", "TypeScript", "Tailwind CSS", "Next.js", "Redux", "Jest"],
+    "softSkills": ["Cross-functional Communication", "Agile Methodology", "Code Reviewing"]
+  },
+  {
+    "role": "Backend Engineer",
+    "industry": "Tech",
+    "technicalSkills": ["Python", "FastAPI", "Docker", "PostgreSQL", "AWS", "CI/CD Pipeline"],
+    "softSkills": ["System Design Thinking", "Mentorship", "Asynchronous Communication"]
+  },
+  {
+    "role": "Full Stack Developer",
+    "industry": "Tech",
+    "technicalSkills": ["React", "Node.js", "TypeScript", "Docker", "Kubernetes", "GraphQL"],
+    "softSkills": ["Project Management", "Stakeholder Management", "Adaptability"]
+  },
+  {
+    "role": "Data Scientist",
+    "industry": "Data",
+    "technicalSkills": ["Python", "Pandas", "Scikit-Learn", "SQL", "TensorFlow", "Tableau"],
+    "softSkills": ["Storytelling with Data", "Business Acumen", "Critical Thinking"]
+  },
+  {
+    "role": "Product Manager",
+    "industry": "Product",
+    "technicalSkills": ["Jira", "SQL", "Figma", "Google Analytics", "A/B Testing"],
+    "softSkills": ["Cross-functional Leadership", "Stakeholder Management", "Empathy", "Strategic Thinking"]
+  },
+  {
+    "role": "UX/UI Designer",
+    "industry": "Design",
+    "technicalSkills": ["Figma", "Adobe Creative Suite", "Prototyping", "User Research", "Wireframing"],
+    "softSkills": ["Empathy", "Receiving Feedback", "Cross-functional Collaboration"]
+  },
+  {
+    "role": "DevOps Engineer",
+    "industry": "Tech",
+    "technicalSkills": ["AWS", "Terraform", "Kubernetes", "Docker", "Linux", "Jenkins"],
+    "softSkills": ["Incident Management", "Process Optimization", "Calm Under Pressure"]
+  },
+  {
+    "role": "Marketing Manager",
+    "industry": "Marketing",
+    "technicalSkills": ["SEO/SEM", "HubSpot", "Google Analytics", "CRM", "Copywriting"],
+    "softSkills": ["Campaign Management", "Creativity", "Analytical Thinking"]
+  },
+  {
+    "role": "Financial Analyst",
+    "industry": "Finance",
+    "technicalSkills": ["Excel", "Financial Modeling", "SQL", "Tableau", "ERP Systems"],
+    "softSkills": ["Attention to Detail", "Presentation Skills", "Strategic Planning"]
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "industry": "Tech",
+    "technicalSkills": ["Python", "PyTorch", "TensorFlow", "MLOps", "CUDA", "AWS SageMaker"],
+    "softSkills": ["Research Mindset", "Problem Solving", "Technical Writing"]
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "industry": "Security",
+    "technicalSkills": ["SIEM", "Penetration Testing", "Python", "Network Security", "Wireshark"],
+    "softSkills": ["Risk Assessment", "Attention to Detail", "Ethical Mindset"]
+  },
+  {
+    "role": "Mobile Developer",
+    "industry": "Tech",
+    "technicalSkills": ["Swift", "Kotlin", "React Native", "Flutter", "Firebase"],
+    "softSkills": ["User-Centric Thinking", "Agile Methodology", "Time Management"]
+  },
+  {
+    "role": "Cloud Architect",
+    "industry": "Tech",
+    "technicalSkills": ["AWS", "Azure", "GCP", "Kubernetes", "Terraform", "Microservices"],
+    "softSkills": ["Strategic Vision", "Leadership", "Technical Communication"]
+  },
+  {
+    "role": "Sales Executive",
+    "industry": "Sales",
+    "technicalSkills": ["Salesforce", "LinkedIn Sales Navigator", "CRM", "Outreach"],
+    "softSkills": ["Negotiation", "Objection Handling", "Resilience", "Active Listening"]
+  },
+  {
+    "role": "HR Manager",
+    "industry": "Human Resources",
+    "technicalSkills": ["Workday", "ATS", "Excel", "Data Analysis"],
+    "softSkills": ["Conflict Resolution", "Empathy", "Confidentiality", "Coaching"]
+  },
+  {
+    "role": "Content Strategist",
+    "industry": "Marketing",
+    "technicalSkills": ["SEO", "CMS", "Google Analytics", "HTML/CSS", "Copywriting"],
+    "softSkills": ["Brand Voice Consistency", "Creativity", "Time Management"]
+  },
+  {
+    "role": "Systems Administrator",
+    "industry": "Tech",
+    "technicalSkills": ["Linux", "Windows Server", "Active Directory", "Networking", "Bash/PowerShell"],
+    "softSkills": ["Troubleshooting", "Patience", "Customer Service"]
+  },
+  {
+    "role": "Quality Assurance (QA) Engineer",
+    "industry": "Tech",
+    "technicalSkills": ["Selenium", "Cypress", "Postman", "Jira", "Python", "Java"],
+    "softSkills": ["Attention to Detail", "Critical Thinking", "Clear Communication"]
+  },
+  {
+    "role": "Blockchain Developer",
+    "industry": "Tech",
+    "technicalSkills": ["Solidity", "Web3.js", "Ethereum", "Rust", "Smart Contracts"],
+    "softSkills": ["Self-Learning", "Adaptability", "Abstract Thinking"]
+  },
+  {
+    "role": "Business Analyst",
+    "industry": "Business",
+    "technicalSkills": ["SQL", "Excel", "Tableau", "Jira", "BPMN"],
+    "softSkills": ["Requirement Gathering", "Stakeholder Management", "Process Modeling"]
+  }
+]
