@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { UserData } from '../App';
-import { Lock, Unlock, ExternalLink, CheckCircle, AlertTriangle, Share2, Search, Zap, Link2 } from 'lucide-react';
+import { Lock, Unlock, ExternalLink, AlertTriangle, Share2, Search, Zap, Link2 } from 'lucide-react';
 
 interface Props {
   userData: Partial<UserData>;

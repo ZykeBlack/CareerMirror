@@ -1,8 +1,8 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { UserData, EvidenceLink } from '../App';
-import { Link2, Plus, X, Sparkles, Check, ChevronDown } from 'lucide-react';
+import { Link2, Plus, X, Sparkles, Check } from 'lucide-react';
 
 interface Props {
   updateUserData: (data: Partial<UserData>) => void;
